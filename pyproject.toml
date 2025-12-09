@@ -1,0 +1,21 @@
+[project]
+name = "newswise-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "asyncpg>=0.31.0",
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.123.9",
+    "passlib[bcrypt]>=1.7.4",
+    "pydantic-settings>=2.12.0",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.20",
+    "requests>=2.32.5",
+    "sqlmodel>=0.0.27",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+    "uvicorn>=0.38.0",
+]
